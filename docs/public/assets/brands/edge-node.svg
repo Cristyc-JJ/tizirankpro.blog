@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#252A35" stroke="#D5A75D" stroke-width="3"/>
+  <path d="M22 18l5-4 5 4 5-4 5 4v2H22v-2z" fill="#D5A75D"/>
+  <text x="32" y="44" text-anchor="middle" fill="#D5A75D" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="800" letter-spacing="0.04em">EN</text>
+</svg>

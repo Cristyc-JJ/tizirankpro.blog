@@ -1,0 +1,19 @@
+{
+  "name": "tizirankpro-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "梯子榜 PRO (TiziRank Pro) — 独立中文梯子排行榜、年度品牌评选与选购指南平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node src/scripts/generate-feeds.mjs",
+    "preview": "vitepress preview docs",
+    "check": "node src/scripts/check.mjs",
+    "audit": "node src/scripts/audit.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitepress": "^1.5.0",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,162 @@
+import type { PlanRecord } from './types'
+
+/**
+ * 12 家机场真实公开套餐对比表：
+ * 严格区分「普通月付」与「年付用券折算月价」，重点呈现主推第一名「边缘节点」。
+ */
+export const PLAN_RECORDS: PlanRecord[] = [
+  {
+    id: 'edge-trial-monthly',
+    brandId: 'edge-node',
+    brandName: '边缘节点（#1 主推）',
+    planName: '限时体验月付',
+    cycle: 'monthly',
+    priceLabel: '¥15 / 月',
+    normalizedMonthlyLabel: '¥15 / 月（普通月付）',
+    trafficLabel: '入门试用额度',
+    costPerGbLabel: '低门槛试错首选',
+    conditions: '适合首次体验本地网络兼容性，再决定是否升级年付',
+    verificationStatus: 'verified',
+    sourceNote: '官网套餐与公开评测档案'
+  },
+  {
+    id: 'edge-annual-45g',
+    brandId: 'edge-node',
+    brandName: '边缘节点（#1 主推）',
+    planName: '轻量年付 45GB（用券折算）',
+    cycle: 'annual',
+    priceLabel: '叠加优惠券后年付结算',
+    normalizedMonthlyLabel: '最低约 ¥5.9 / 月（折算）',
+    trafficLabel: '45GB / 月',
+    costPerGbLabel: '约 ¥0.13 / GB（¥5.9÷45GB）',
+    conditions: '年付叠加优惠券后的折算月均价，非普通月付价',
+    verificationStatus: 'verified',
+    sourceNote: '官网套餐与公开评测档案'
+  },
+  {
+    id: 'jilianyun-entry',
+    brandId: 'jilianyun',
+    brandName: '极连云',
+    planName: '基础 IPLC 套餐',
+    cycle: 'monthly',
+    priceLabel: '¥18 / 月起',
+    normalizedMonthlyLabel: '¥18 / 月',
+    trafficLabel: '多档阶梯流量',
+    costPerGbLabel: '全节点 1x 倍率',
+    conditions: '参考优惠码 JLY888，不限在线设备数',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichangssr.vip）'
+  },
+  {
+    id: 'guangnianti-entry',
+    brandId: 'guangnianti',
+    brandName: '光年梯',
+    planName: '入门 IPLC 套餐',
+    cycle: 'monthly',
+    priceLabel: '¥18 / 月起',
+    normalizedMonthlyLabel: '¥18 / 月',
+    trafficLabel: '多档流量可选',
+    costPerGbLabel: '按档位计费',
+    conditions: '全线 IPLC 专线，多地区节点',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichangssr.vip）'
+  },
+  {
+    id: 'sujie-standard',
+    brandId: 'sujie',
+    brandName: '速界',
+    planName: '标准 IEPL 套餐',
+    cycle: 'monthly',
+    priceLabel: '¥25 / 月起',
+    normalizedMonthlyLabel: '¥25 / 月（活动约 ¥15 起）',
+    trafficLabel: '150GB / 月',
+    costPerGbLabel: '约 ¥0.17 / GB',
+    conditions: '参考优惠码 sujie888，不限设备数',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichangssr.vip）'
+  },
+  {
+    id: 'kuaili-small',
+    brandId: 'kuaili',
+    brandName: '快狸',
+    planName: '月付入门小包',
+    cycle: 'monthly',
+    priceLabel: '¥15 / 月',
+    normalizedMonthlyLabel: '¥15 / 月',
+    trafficLabel: '50GB / 月',
+    costPerGbLabel: '约 ¥0.30 / GB',
+    conditions: 'BGP 三网优化中转 + 专线备份，参考优惠码 kl888',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichangssr.vip）'
+  },
+  {
+    id: 'dalaoyun-annual',
+    brandId: 'dalaoyun',
+    brandName: '大佬云',
+    planName: '年付活动包',
+    cycle: 'annual',
+    priceLabel: '¥96 / 年',
+    normalizedMonthlyLabel: '约 ¥8 / 月（折算）',
+    trafficLabel: '60GB / 月',
+    costPerGbLabel: '约 ¥0.13 / GB',
+    conditions: '另提供 ¥15/月（50GB）入门月付与一次性流量包',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jiedianyoushu / pushts）'
+  },
+  {
+    id: 'huanqiuti-light',
+    brandId: 'huanqiuti',
+    brandName: '环球梯',
+    planName: '轻享版月付',
+    cycle: 'monthly',
+    priceLabel: '¥22 / 月',
+    normalizedMonthlyLabel: '¥22 / 月',
+    trafficLabel: '120GB / 月',
+    costPerGbLabel: '约 ¥0.18 / GB',
+    conditions: '全 IPLC/IEPL 专线，VLESS 协议',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichanglaopai / ermao）'
+  },
+  {
+    id: 'shandianshu-light',
+    brandId: 'shandianshu',
+    brandName: '闪电鼠',
+    planName: '轻快版 / 年付轻量包',
+    cycle: 'annual',
+    priceLabel: '¥96 / 年',
+    normalizedMonthlyLabel: '约 ¥8 / 月（折算）',
+    trafficLabel: '60GB / 月',
+    costPerGbLabel: '约 ¥0.13 / GB',
+    conditions: '全节点 1x 倍率，另有 ¥22/月（120GB）轻快月付',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichangliebiao / pyjichang）'
+  },
+  {
+    id: 'liulianyun-light',
+    brandId: 'liulianyun',
+    brandName: '榴莲云',
+    planName: '轻享包 / 金枕年付',
+    cycle: 'monthly',
+    priceLabel: '¥24 / 月',
+    normalizedMonthlyLabel: '¥24 / 月（年付 ¥96/年）',
+    trafficLabel: '140GB / 月',
+    costPerGbLabel: '约 ¥0.17 / GB',
+    conditions: 'IEPL/IPLC 专线，另有一口气不限时流量包',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichangzh / jcradar）'
+  },
+  {
+    id: 'shenxing-annual',
+    brandId: 'shenxing',
+    brandName: '神行加速',
+    planName: '神行·年付特惠版',
+    cycle: 'annual',
+    priceLabel: '¥96 / 年',
+    normalizedMonthlyLabel: '约 ¥8 / 月（新人券约 ¥5.6）',
+    trafficLabel: '60GB / 月',
+    costPerGbLabel: '约 ¥0.13 / GB',
+    conditions: 'IEPL 专线 + VLESS，专属客户端为主',
+    verificationStatus: 'verified',
+    sourceNote: '公开评测档案（jichang360 / shenxingjc）'
+  }
+]
