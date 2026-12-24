@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const HOST = 'tizirankpro.blog'
-const KEY = '1783af2d6af143cab09d1c2566253b5c'
+const KEY = '2e7ea10a21b940189b6d1272edc0b276'
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`
 const SITEMAP_PATH = path.resolve('docs/.vitepress/dist/sitemap.xml')
 
