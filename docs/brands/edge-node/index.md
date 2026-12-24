@@ -27,7 +27,7 @@ updatedAt: 2026-12-20
 | 客户端支持 | 专属客户端 / Clash / VLESS 兼容（具体以官网套餐说明为准） |
 | 资料来源 | 官网套餐说明与公开评测档案（jichangssr.vip / ygjc.cc） |
 | 更新日期 | 2026-12-20 |
-| 官方入口 | [前往 边缘节点 官网（推广链接）](https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9) |
+| 官方入口 | <a href="/go/edge-node/" target="_blank" rel="sponsored nofollow noopener">前往 边缘节点 官网（推广链接）</a> |
 
 ## 核心亮点套餐与价格口径全透明拆解
 
@@ -82,7 +82,7 @@ updatedAt: 2026-12-20
 
 ### 第一步：注册并核对套餐页信息
 
-通过官方入口进入注册页面：[前往 边缘节点 官网（推广链接）](https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9)。登录后在购买套餐前，花一分钟确认以下四项信息：
+通过官方入口进入注册页面：<a href="/go/edge-node/" target="_blank" rel="sponsored nofollow noopener">前往 边缘节点 官网（推广链接）</a>。登录后在购买套餐前，花一分钟确认以下四项信息：
 
 1. 当前选中的是 **¥15/月限时体验月付** 还是年付轻量档；
 2. 页面显示的**实付总金额**与可用优惠券是否准确生效；
@@ -171,4 +171,4 @@ updatedAt: 2026-12-20
 
 ---
 
-> **再次提示（推广披露）**：边缘节点（EdgeNova）为本站唯一重点主推品牌，以下入口含商业推广参数（`rel="sponsored nofollow noopener"`）：[前往 边缘节点 官网注册体验](https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9)。选购前请务必以官网实时结算页的实付金额、流量规则与续费条款为准。
+> **再次提示（推广披露）**：边缘节点（EdgeNova）为本站唯一重点主推品牌，以下入口含商业推广参数（`rel="sponsored nofollow noopener"`）：<a href="/go/edge-node/" target="_blank" rel="sponsored nofollow noopener">前往 边缘节点 官网注册体验</a>。选购前请务必以官网实时结算页的实付金额、流量规则与续费条款为准。

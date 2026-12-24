@@ -43,7 +43,7 @@ export const BRAND_SLOTS: BrandRecord[] = [
       '¥5.9/月为年付叠加优惠券后的折算月均价，非普通月付价',
       '入门档部分协议/客户端限制请以官网购买页说明为准'
     ],
-    officialLink: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9'
+    officialLink: '/go/edge-node/'
   },
   {
     id: 'jilianyun',

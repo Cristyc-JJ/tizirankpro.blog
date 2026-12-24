@@ -117,7 +117,7 @@ const needCards: Array<{ key: NeedTag; title: string; desc: string; href: string
             <div class="tr-hero-actions">
               <a href="#full-ranking" class="tr-btn tr-btn--dark">查看完整排行榜</a>
               <a
-                href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9"
+                href="/go/edge-node/"
                 target="_blank"
                 rel="sponsored nofollow noopener"
                 class="tr-btn tr-btn--amber"

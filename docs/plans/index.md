@@ -53,7 +53,7 @@ updatedAt: 2026-12-20
 | **榴莲云** | IEPL / IPLC 专线 | ¥24 / 月（140GB） | ¥96 / 年（60GB/月，折算 ¥8/月） | 月付约 **¥0.17 / GB**；年付约 **¥0.13 / GB** |
 | **神行加速** | IEPL，VLESS 协议 | ¥15–23 / 月 | ¥96 / 年（60GB/月，折算 ¥8/月） | 年付约 **¥0.13 / GB** |
 
-> **阅读提示与推广披露**：上表中**边缘节点（EdgeNova）** 为本站唯一重点主推品牌，其注册链接含商业推广参数（`rel="sponsored nofollow noopener"`）。完整口径与选购细节见 [边缘节点品牌资料](/brands/edge-node/)；官方入口：[前往 边缘节点 官网](https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9)。其他品牌价格与参数均来自公开套餐说明，购买前请以各品牌官网实时结算页为准。
+> **阅读提示与推广披露**：上表中**边缘节点（EdgeNova）** 为本站唯一重点主推品牌，其注册链接含商业推广参数（`rel="sponsored nofollow noopener"`）。完整口径与选购细节见 [边缘节点品牌资料](/brands/edge-node/)；官方入口：<a href="/go/edge-node/" target="_blank" rel="sponsored nofollow noopener">前往 边缘节点 官网</a>。其他品牌价格与参数均来自公开套餐说明，购买前请以各品牌官网实时结算页为准。
 
 ### 从这张表里能读出哪 3 个重要规律？
 

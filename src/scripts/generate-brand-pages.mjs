@@ -14,7 +14,7 @@ const brands = [
     regions: '香港、台湾、日本、新加坡、美国等',
     clients: '专属客户端 / Clash / VLESS 兼容（以套餐说明为准）',
     summary: '主打 IPLC 专线与轻量低门槛方案。提供 ¥15/月「限时体验月付」方便低成本试错，并有 45GB/月年付轻量档（用券后折算最低约 ¥5.9/月），节点覆盖港台日新美常用地区。',
-    link: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    link: '/go/edge-node/',
     source: '官网套餐与公开评测档案（jichangssr.vip / ygjc.cc）',
     extra: `## 核心亮点套餐（口径透明说明）
 
